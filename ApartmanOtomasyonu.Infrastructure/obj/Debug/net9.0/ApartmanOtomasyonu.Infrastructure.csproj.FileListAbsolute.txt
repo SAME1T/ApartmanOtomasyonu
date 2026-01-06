@@ -1,0 +1,17 @@
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Infrastructure\bin\Debug\net9.0\ApartmanOtomasyonu.Infrastructure.deps.json
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Infrastructure\bin\Debug\net9.0\ApartmanOtomasyonu.Infrastructure.dll
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Infrastructure\bin\Debug\net9.0\ApartmanOtomasyonu.Infrastructure.pdb
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Infrastructure\bin\Debug\net9.0\ApartmanOtomasyonu.Application.dll
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Infrastructure\bin\Debug\net9.0\ApartmanOtomasyonu.Domain.dll
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Infrastructure\bin\Debug\net9.0\ApartmanOtomasyonu.Application.pdb
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Infrastructure\bin\Debug\net9.0\ApartmanOtomasyonu.Domain.pdb
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Infrastructure\obj\Debug\net9.0\ApartmanOtomasyonu.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Infrastructure\obj\Debug\net9.0\ApartmanOtomasyonu.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Infrastructure\obj\Debug\net9.0\ApartmanOtomasyonu.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Infrastructure\obj\Debug\net9.0\ApartmanOtomasyonu.Infrastructure.AssemblyInfo.cs
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Infrastructure\obj\Debug\net9.0\ApartmanOtomasyonu.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Infrastructure\obj\Debug\net9.0\Apartman.F172B57F.Up2Date
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Infrastructure\obj\Debug\net9.0\ApartmanOtomasyonu.Infrastructure.dll
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Infrastructure\obj\Debug\net9.0\refint\ApartmanOtomasyonu.Infrastructure.dll
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Infrastructure\obj\Debug\net9.0\ApartmanOtomasyonu.Infrastructure.pdb
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Infrastructure\obj\Debug\net9.0\ref\ApartmanOtomasyonu.Infrastructure.dll

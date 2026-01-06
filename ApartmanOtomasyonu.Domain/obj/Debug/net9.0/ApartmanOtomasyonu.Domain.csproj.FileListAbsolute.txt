@@ -1,0 +1,11 @@
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Domain\bin\Debug\net9.0\ApartmanOtomasyonu.Domain.deps.json
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Domain\bin\Debug\net9.0\ApartmanOtomasyonu.Domain.dll
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Domain\bin\Debug\net9.0\ApartmanOtomasyonu.Domain.pdb
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Domain\obj\Debug\net9.0\ApartmanOtomasyonu.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Domain\obj\Debug\net9.0\ApartmanOtomasyonu.Domain.AssemblyInfoInputs.cache
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Domain\obj\Debug\net9.0\ApartmanOtomasyonu.Domain.AssemblyInfo.cs
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Domain\obj\Debug\net9.0\ApartmanOtomasyonu.Domain.csproj.CoreCompileInputs.cache
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Domain\obj\Debug\net9.0\ApartmanOtomasyonu.Domain.dll
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Domain\obj\Debug\net9.0\refint\ApartmanOtomasyonu.Domain.dll
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Domain\obj\Debug\net9.0\ApartmanOtomasyonu.Domain.pdb
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Domain\obj\Debug\net9.0\ref\ApartmanOtomasyonu.Domain.dll

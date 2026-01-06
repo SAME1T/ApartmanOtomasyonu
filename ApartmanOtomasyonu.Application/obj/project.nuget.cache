@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "1EyuvZGPVKA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\The Coder Farmer\\Desktop\\ApartmanOtomasyonu\\ApartmanOtomasyonu.Application\\ApartmanOtomasyonu.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\The Coder Farmer\\.nuget\\packages\\bcrypt.net-next\\4.0.3\\bcrypt.net-next.4.0.3.nupkg.sha512",
+    "C:\\Users\\The Coder Farmer\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.1\\microsoft.extensions.dependencyinjection.abstractions.10.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}

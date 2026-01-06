@@ -1,0 +1,6 @@
+@ApartmanOtomasyonu.Api_HostAddress = http://localhost:5148
+
+GET {{ApartmanOtomasyonu.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

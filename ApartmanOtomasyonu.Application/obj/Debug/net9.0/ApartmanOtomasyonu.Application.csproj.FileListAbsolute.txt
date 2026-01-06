@@ -1,0 +1,15 @@
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Application\bin\Debug\net9.0\ApartmanOtomasyonu.Application.deps.json
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Application\bin\Debug\net9.0\ApartmanOtomasyonu.Application.dll
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Application\bin\Debug\net9.0\ApartmanOtomasyonu.Application.pdb
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Application\bin\Debug\net9.0\ApartmanOtomasyonu.Domain.dll
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Application\bin\Debug\net9.0\ApartmanOtomasyonu.Domain.pdb
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Application\obj\Debug\net9.0\ApartmanOtomasyonu.Application.csproj.AssemblyReference.cache
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Application\obj\Debug\net9.0\ApartmanOtomasyonu.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Application\obj\Debug\net9.0\ApartmanOtomasyonu.Application.AssemblyInfoInputs.cache
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Application\obj\Debug\net9.0\ApartmanOtomasyonu.Application.AssemblyInfo.cs
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Application\obj\Debug\net9.0\ApartmanOtomasyonu.Application.csproj.CoreCompileInputs.cache
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Application\obj\Debug\net9.0\Apartman.7B8D7FF6.Up2Date
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Application\obj\Debug\net9.0\ApartmanOtomasyonu.Application.dll
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Application\obj\Debug\net9.0\refint\ApartmanOtomasyonu.Application.dll
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Application\obj\Debug\net9.0\ApartmanOtomasyonu.Application.pdb
+C:\Users\The Coder Farmer\Desktop\ApartmanOtomasyonu\ApartmanOtomasyonu.Application\obj\Debug\net9.0\ref\ApartmanOtomasyonu.Application.dll

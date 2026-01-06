@@ -1,0 +1,219 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\The Coder Farmer\\Desktop\\ApartmanOtomasyonu\\ApartmanOtomasyonu.WinForms\\ApartmanOtomasyonu.WinForms.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\The Coder Farmer\\Desktop\\ApartmanOtomasyonu\\ApartmanOtomasyonu.Application\\ApartmanOtomasyonu.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\The Coder Farmer\\Desktop\\ApartmanOtomasyonu\\ApartmanOtomasyonu.Application\\ApartmanOtomasyonu.Application.csproj",
+        "projectName": "ApartmanOtomasyonu.Application",
+        "projectPath": "C:\\Users\\The Coder Farmer\\Desktop\\ApartmanOtomasyonu\\ApartmanOtomasyonu.Application\\ApartmanOtomasyonu.Application.csproj",
+        "packagesPath": "C:\\Users\\The Coder Farmer\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\The Coder Farmer\\Desktop\\ApartmanOtomasyonu\\ApartmanOtomasyonu.Application\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\The Coder Farmer\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\The Coder Farmer\\Desktop\\ApartmanOtomasyonu\\ApartmanOtomasyonu.Domain\\ApartmanOtomasyonu.Domain.csproj": {
+                "projectPath": "C:\\Users\\The Coder Farmer\\Desktop\\ApartmanOtomasyonu\\ApartmanOtomasyonu.Domain\\ApartmanOtomasyonu.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "BCrypt.Net-Next": {
+              "target": "Package",
+              "version": "[4.0.3, )"
+            },
+            "Microsoft.Extensions.DependencyInjection.Abstractions": {
+              "target": "Package",
+              "version": "[10.0.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\The Coder Farmer\\Desktop\\ApartmanOtomasyonu\\ApartmanOtomasyonu.Domain\\ApartmanOtomasyonu.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\The Coder Farmer\\Desktop\\ApartmanOtomasyonu\\ApartmanOtomasyonu.Domain\\ApartmanOtomasyonu.Domain.csproj",
+        "projectName": "ApartmanOtomasyonu.Domain",
+        "projectPath": "C:\\Users\\The Coder Farmer\\Desktop\\ApartmanOtomasyonu\\ApartmanOtomasyonu.Domain\\ApartmanOtomasyonu.Domain.csproj",
+        "packagesPath": "C:\\Users\\The Coder Farmer\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\The Coder Farmer\\Desktop\\ApartmanOtomasyonu\\ApartmanOtomasyonu.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\The Coder Farmer\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\The Coder Farmer\\Desktop\\ApartmanOtomasyonu\\ApartmanOtomasyonu.WinForms\\ApartmanOtomasyonu.WinForms.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\The Coder Farmer\\Desktop\\ApartmanOtomasyonu\\ApartmanOtomasyonu.WinForms\\ApartmanOtomasyonu.WinForms.csproj",
+        "projectName": "ApartmanOtomasyonu.WinForms",
+        "projectPath": "C:\\Users\\The Coder Farmer\\Desktop\\ApartmanOtomasyonu\\ApartmanOtomasyonu.WinForms\\ApartmanOtomasyonu.WinForms.csproj",
+        "packagesPath": "C:\\Users\\The Coder Farmer\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\The Coder Farmer\\Desktop\\ApartmanOtomasyonu\\ApartmanOtomasyonu.WinForms\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\The Coder Farmer\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0-windows"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0-windows7.0": {
+            "targetAlias": "net9.0-windows",
+            "projectReferences": {
+              "C:\\Users\\The Coder Farmer\\Desktop\\ApartmanOtomasyonu\\ApartmanOtomasyonu.Application\\ApartmanOtomasyonu.Application.csproj": {
+                "projectPath": "C:\\Users\\The Coder Farmer\\Desktop\\ApartmanOtomasyonu\\ApartmanOtomasyonu.Application\\ApartmanOtomasyonu.Application.csproj"
+              },
+              "C:\\Users\\The Coder Farmer\\Desktop\\ApartmanOtomasyonu\\ApartmanOtomasyonu.Domain\\ApartmanOtomasyonu.Domain.csproj": {
+                "projectPath": "C:\\Users\\The Coder Farmer\\Desktop\\ApartmanOtomasyonu\\ApartmanOtomasyonu.Domain\\ApartmanOtomasyonu.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0-windows7.0": {
+          "targetAlias": "net9.0-windows",
+          "dependencies": {
+            "DevExpress.Win.Grid": {
+              "target": "Package",
+              "version": "[25.2.3, )"
+            },
+            "DevExpress.Win.Navigation": {
+              "target": "Package",
+              "version": "[25.2.3, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WindowsForms": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
